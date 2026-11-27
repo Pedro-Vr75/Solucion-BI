@@ -1,0 +1,88 @@
+=== VALIDACIÓN DEL CONJUNTO INTEGRADO (solucion_bi.db) ===
+
+                                                             control esperado obtenido resultado
+                  Establecimientos cargados = filas del CSV original      626      626        OK
+                                     Establecimientos sin cod_canton        0        0        OK
+                                      Cantones en la tabla integrada      221      221        OK
+                         cod_canton duplicados en la tabla integrada        0        0        OK
+                   Camas disponibles: CSV original = tabla integrada    23726    23726        OK
+                             Egresos: CSV original = tabla integrada  1132667  1132667        OK
+                      Días de estada: CSV original = tabla integrada  5143116  5143116        OK
+                          Población 2024: hoja 3.3 = tabla integrada 17966573 17966573        OK
+                                       Camas públicas = boletín INEC    14328    14328        OK
+                                       Camas privadas = boletín INEC     9398     9398        OK
+                    Egresos por 1.000 hab. (nacional) = boletín INEC    63.04    63.04        OK
+    Integridad referencial establecimiento -> dim_canton (huérfanos)        0        0        OK
+                              Cantones sin internación con camas > 0        0        0        OK
+                                            Cantones sin internación       96       96        OK
+Camas públicas + privadas = camas disponibles (filas que no cuadran)        0        0        OK
+          Hombres + mujeres = población total (filas que no cuadran)        0        0        OK
+     Suma de etapas de vida = población total (filas que no cuadran)        0        0        OK
+                 Indicadores negativos o nulos en cantones con camas        0        0        OK
+                     Nombres de cantón distintos al catálogo oficial        0        0        OK
+
+Controles superados: 19 de 19
+
+--- Registros conservados con bandera de revisión ---
+ disp_mayor_dotacion  ocupacion_mayor_100
+                  15                   19 
+
+--- Asignación de cod_canton por método ---
+ metodo_asignacion  establecimientos  cantones
+      equivalencia               104         6
+nombre_normalizado               522       119 
+
+--- Muestra: 10 cantones con internación y menos camas por 10.000 hab. ---
+                     provincia                canton  pob_total  camas_disponibles  camas_por_10k_hab
+Santo Domingo de los Tsáchilas          La Concordia      56683                  3               0.53
+                        Manabí           Montecristi     106147                  8               0.75
+                      Orellana La Joya de los Sachas      55268                  5               0.90
+                        Guayas           Santa Lucía      46537                  7               1.50
+                        Manabí               Tosagua      44859                  7               1.56
+                        Guayas              Naranjal      91937                 20               2.18
+                      Cotopaxi               La Maná      57161                 13               2.27
+                     Pichincha                 Mejía     107385                 25               2.33
+                        Guayas           Pedro Carbo      56289                 15               2.66
+                     Pichincha               Cayambe     112454                 32               2.85 
+
+--- Muestra: provincias ordenadas por camas por 10.000 hab. (vista v_provincia) ---
+                     provincia  pob_total  camas_disponibles  camas_publicas  camas_privadas  camas_por_10k_hab  egresos_por_1k_hab  pct_ocupacion
+                      Orellana     192831                124             104              20               6.43               37.79           51.5
+                       Bolívar     204410                189             162              27               9.25               44.03           42.9
+                    Esmeraldas     601626                557             478              79               9.26               37.36           44.0
+                   Santa Elena     403478                412             213             199              10.21               48.58           46.3
+                     Sucumbíos     205253                211             168              43              10.28               62.34           64.0
+                      Cotopaxi     489147                505             394             111              10.32               45.61           49.0
+                        Carchi     177813                188             182               6              10.57               51.37           48.6
+                      Los Ríos     968660               1056             492             564              10.90               44.00           39.6
+                      Imbabura     494035                541             433             108              10.95               65.67           54.0
+                         Cañar     237470                264             214              50              11.12               68.65           51.4
+                          Napo     138541                155             148               7              11.19               66.91           64.2
+              Zamora Chinchipe     117650                140             140               0              11.90               72.35           53.9
+                        Manabí    1699434               2030            1443             587              11.95               59.96           61.5
+                        Guayas    4739771               5822            2803            3019              12.28               57.11           63.5
+               Morona Santiago     206327                272             239              33              13.18               68.33           52.4
+                       Pastaza     119032                158             158               0              13.27               58.71           50.3
+                        El Oro     748627               1027             635             392              13.72               63.93           55.3
+                    Chimborazo     488857                696             498             198              14.24               66.38           48.8
+                     Galápagos      30082                 45              45               0              14.96               61.43           40.3
+                         Azuay     831220               1266             656             610              15.23               91.30           62.9
+Santo Domingo de los Tsáchilas     523524                800             385             415              15.28               72.36           60.8
+                          Loja     497438                798             522             276              16.04               69.06           45.2
+                     Pichincha    3272265               5473            3133            2340              16.73               76.44           68.1
+                    Tungurahua     579082                997             683             314              17.22               80.83           54.7 
+
+--- Cantones más poblados sin establecimientos con internación ---
+ provincia        canton  pob_total
+  Los Ríos      Valencia      55584
+    Manabí     Santa Ana      53749
+Chimborazo         Guano      49466
+  Los Ríos       Mocache      43955
+ Pichincha Pedro Moncayo      43238
+      Loja      Catamayo      36192
+Esmeraldas      Rioverde      36052
+    Manabí    24 de Mayo      32819
+      Napo     Archidona      32331
+    Manabí      Jaramijó      32223
+
+Población en cantones sin internación: 1,513,325

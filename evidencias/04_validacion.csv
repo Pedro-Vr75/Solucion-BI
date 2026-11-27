@@ -1,0 +1,20 @@
+﻿control,esperado,obtenido,resultado
+Establecimientos cargados = filas del CSV original,626,626,OK
+Establecimientos sin cod_canton,0,0,OK
+Cantones en la tabla integrada,221,221,OK
+cod_canton duplicados en la tabla integrada,0,0,OK
+Camas disponibles: CSV original = tabla integrada,23726,23726,OK
+Egresos: CSV original = tabla integrada,1132667,1132667,OK
+Días de estada: CSV original = tabla integrada,5143116,5143116,OK
+Población 2024: hoja 3.3 = tabla integrada,17966573,17966573,OK
+Camas públicas = boletín INEC,14328,14328,OK
+Camas privadas = boletín INEC,9398,9398,OK
+Egresos por 1.000 hab. (nacional) = boletín INEC,63.04,63.04,OK
+Integridad referencial establecimiento -> dim_canton (huérfanos),0,0,OK
+Cantones sin internación con camas > 0,0,0,OK
+Cantones sin internación,96,96,OK
+Camas públicas + privadas = camas disponibles (filas que no cuadran),0,0,OK
+Hombres + mujeres = población total (filas que no cuadran),0,0,OK
+Suma de etapas de vida = población total (filas que no cuadran),0,0,OK
+Indicadores negativos o nulos en cantones con camas,0,0,OK
+Nombres de cantón distintos al catálogo oficial,0,0,OK
