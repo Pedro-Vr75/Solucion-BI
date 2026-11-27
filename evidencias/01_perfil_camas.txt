@@ -1,0 +1,99 @@
+=== PERFIL: inec_camas_hospitalarias_2024.csv ===
+Filas: 626  Columnas: 131
+Separador ';'  |  Codificación UTF-8 con BOM  |  Fin de línea CRLF
+Grano: una fila por establecimiento de salud con internación (sin código de establecimiento)
+
+--- Tipos de datos ---
+int64     123
+object      8 
+
+--- Valores nulos por columna (solo las que tienen) ---
+Ninguna columna tiene nulos 
+
+Filas duplicadas exactas: 0
+Filas que repiten la combinación de las 8 columnas descriptivas: 163  -> no existe identificador único de establecimiento
+
+--- Valores distintos en columnas categóricas ---
+prov_ubi     24
+cant_ubi    125
+parr_ubi    249
+area_ubi      2
+clase        12
+tipo          4
+entidad       9
+sector        3 
+
+[area_ubi]
+area_ubi
+Urbana    598
+Rural      28 
+
+[clase]
+clase
+Hospital básico                                                  300
+Establecimientos del día que prestan internacion hospitalaria    124
+Hospital general                                                 119
+Hospital de especialidades                                        37
+Clínica general (sin especialidad)                                10
+Oncológico                                                         9
+Otras clínicas especializadas                                      8
+Psiquiátrico y Sanatorio de Alcohólicos                            6
+Gineco-Obstétrico                                                  6
+Pediátrico                                                         4
+Geriátrico                                                         2
+Infectología                                                       1 
+
+[tipo]
+tipo
+Sin tipo hospitales básicos            300
+Agudo                                  298
+Crónico                                 17
+Clínicas generales sin especialidad     11 
+
+[entidad]
+entidad
+Privados con fines de lucro                  409
+Ministerio de Salud Pública                  134
+Privados sin fines de lucro                   27
+Instituto Ecuatoriano de Seguridad Social     25
+Ministerio de Defensa Nacional                13
+Sociedad de Lucha Contra el Cáncer             8
+Municipios                                     4
+Junta Beneficencia de Guayaquil                4
+Otros públicos                                 2 
+
+[sector]
+sector
+Privado con fines de lucro    409
+Público                       178
+Privado sin fines de lucro     39 
+
+--- Variables numéricas principales ---
+            count     mean      std    min     25%     50%      75%       max
+camas_dnor  626.0     39.4     66.7    2.0     9.0    15.5     31.0     587.0
+camas_disp  626.0     37.9     61.8    1.0     9.0    16.0     31.0     513.0
+dia_estad   626.0   8215.8  19126.4    6.0   329.8  1211.5   5248.0  187476.0
+dias_cdis   626.0  13825.0  22396.5  455.0  3294.0  5747.0  11575.2  187100.0
+totegres    626.0   1809.4   3205.5    4.0   207.2   635.0   1673.0   25455.0
+falmen48    626.0      6.3     17.8    0.0     0.0     1.0      4.0     182.0
+falmas48    626.0     22.0     61.6    0.0     0.0     1.0      8.0     665.0 
+
+--- Reglas de consistencia ---
+Establecimientos con 0 camas disponibles: 0
+Establecimientos con 0 egresos: 0
+camas_disp > camas_dnor (más disponibles que dotación normal): 15
+dia_estad > dias_cdis (ocupación > 100%): 19
+dias_cdis > camas_disp*366 (días-cama fuera de rango): 90
+Columnas de camas por especialidad (dot*/dis*): 63 dot / 53 dis -> formato ancho
+
+--- Espacios en blanco al inicio/fin en texto ---
+Ninguno 
+
+--- Mayúsculas inconsistentes en nombres de cantón (ej. 'De' en lugar de 'de') ---
+['Baños De Agua Santa', 'La Joya De Los Sachas', 'Lomas De Sargentillo', 'San Jacinto De Yaguachi', 'San Pedro De Pelileo', 'Santiago De Pillaro'] 
+
+--- Columnas sin nombres descriptivos (ejemplos) ---
+dotmedic, dismedic, camas_dnor, dias_cdis, falmen48 ... requieren diccionario de variables del INEC
+
+Provincias: 24  Cantones: 125  Pares provincia-cantón: 125
+Total camas disponibles: 23,726  |  Total egresos: 1,132,667

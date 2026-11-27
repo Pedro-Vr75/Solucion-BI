@@ -1,0 +1,138 @@
+=== CORRESPONDENCIA provincia + cantón ===
+Pares en camas: 125  |  Cantones en población: 221
+Coincidencias por texto EXACTO: 108 de 125
+Coincidencias tras NORMALIZAR (mayúsculas, sin tildes, sin espacios dobles): 119 de 125
+
+--- Pares de camas sin correspondencia exacta (texto distinto entre fuentes) ---
+                     provincia                     canton
+                     Pichincha                      Quito
+                         Azuay                     Sigsig
+                      Los Ríos                   Buena Fé
+                    Esmeraldas                   Quininde
+                      Orellana                   Orellana
+                      Imbabura                   Cotacahi
+                        Guayas                    Empalme
+                        Guayas    San Jacinto De Yaguachi
+                        Guayas                Santa Lucia
+                     Galápagos              San Cristobal
+                    Tungurahua       San Pedro De Pelileo
+Santo Domingo de los Tsáchilas               La Condordia
+                        Guayas       Lomas De Sargentillo
+                      Orellana      La Joya De Los Sachas
+                    Tungurahua        Santiago De Pillaro
+                    Tungurahua        Baños De Agua Santa
+                        Guayas Crnel. Marcelino Maridueña 
+
+--- Pares de camas sin correspondencia ni siquiera normalizados ---
+               provincia_camas               canton_camas
+                        Guayas Crnel. Marcelino Maridueña
+                        Guayas                    Empalme
+                      Imbabura                   Cotacahi
+                      Orellana                   Orellana
+                     Pichincha                      Quito
+Santo Domingo de los Tsáchilas               La Condordia 
+
+--- Cantones con población pero SIN establecimientos con internación: 102 ---
+cod_canton                  provincia_pob                       canton_pob
+      0115                          Azuay            Camilo Ponce Enríquez
+      0111                          Azuay                        Chordeleg
+      0112                          Azuay                           El Pan
+      0114                          Azuay                       Guachapala
+      0104                          Azuay                            Nabón
+      0110                          Azuay                              Oña
+      0106                          Azuay                           Pucará
+      0107                          Azuay                     San Fernando
+      0113                          Azuay                   Sevilla de Oro
+      0206                        Bolívar                           Caluma
+      0203                        Bolívar                           Chimbo
+      0204                        Bolívar                        Echeandía
+      0207                        Bolívar                        Las Naves
+      0302                          Cañar                          Biblián
+      0306                          Cañar                            Déleg
+      0305                          Cañar                         El Tambo
+      0307                          Cañar                           Suscal
+      0402                         Carchi                          Bolívar
+      0404                         Carchi                             Mira
+      0406                         Carchi               San Pedro de Huaca
+      0610                     Chimborazo                          Cumandá
+      0607                     Chimborazo                            Guano
+      0608                     Chimborazo                       Pallatanga
+      0609                     Chimborazo                           Penipe
+      0506                       Cotopaxi                        Saquisilí
+      0703                         El Oro                        Atahualpa
+      0704                         El Oro                           Balsas
+      0705                         El Oro                           Chilla
+      0714                         El Oro                        Las Lajas
+      0708                         El Oro                        Marcabelí
+      0711                         El Oro                        Portovelo
+      0807                     Esmeraldas                         Rioverde
+      2002                      Galápagos                          Isabela
+      0902                         Guayas Alfredo Baquerizo Moreno (Jujan)
+      0903                         Guayas                            Balao
+      0905                         Guayas                          Colimes
+      0923                         Guayas      Coronel Marcelino Maridueña
+      0908                         Guayas                       El Empalme
+      0927                         Guayas         General Antonio Elizalde
+      0928                         Guayas                     Isidro Ayora
+      0925                         Guayas                            Nobol
+      0913                         Guayas                        Palestina
+      0922                         Guayas                    Simón Bolívar
+      1003                       Imbabura                        Cotacachi
+      1005                       Imbabura                        Pimampiro
+      1006                       Imbabura            San Miguel de Urcuquí
+      1103                           Loja                         Catamayo
+      1104                           Loja                           Celica
+      1105                           Loja                     Chaguarpamba
+      1107                           Loja                        Gonzanamá
+      1116                           Loja                           Olmedo
+      1114                           Loja                           Pindal
+      1115                           Loja                         Quilanga
+      1112                           Loja                        Sozoranga
+      1113                           Loja                        Zapotillo
+      1212                       Los Ríos                          Mocache
+      1203                       Los Ríos                         Montalvo
+      1209                       Los Ríos                         Palenque
+      1213                       Los Ríos                       Quinsaloma
+      1211                       Los Ríos                         Valencia
+      1316                         Manabí                       24 de Mayo
+      1320                         Manabí                             Jama
+      1321                         Manabí                         Jaramijó
+      1307                         Manabí                            Junín
+      1318                         Manabí                           Olmedo
+      1319                         Manabí                     Puerto López
+      1313                         Manabí                        Santa Ana
+      1407                Morona Santiago                         Huamboya
+      1410                Morona Santiago                          Logroño
+      1411                Morona Santiago                      Pablo Sexto
+      1404                Morona Santiago                           Palora
+      1408                Morona Santiago                   San Juan Bosco
+      1412                Morona Santiago                         Tiwintza
+      1503                           Napo                        Archidona
+      1509                           Napo      Carlos Julio Arosemena Tola
+      1504                           Napo                         El Chaco
+      2201                       Orellana            Francisco de Orellana
+      2204                       Orellana                           Loreto
+      1604                        Pastaza                          Arajuno
+      1602                        Pastaza                             Mera
+      1603                        Pastaza                      Santa Clara
+      1701                      Pichincha  Distrito Metropolitano de Quito
+      1704                      Pichincha                    Pedro Moncayo
+      1709                      Pichincha                     Puerto Quito
+      1707                      Pichincha         San Miguel de los Bancos
+      2302 Santo Domingo de los Tsáchilas                     La Concordia
+      2106                      Sucumbíos                         Cascales
+      2107                      Sucumbíos                         Cuyabeno
+      2102                      Sucumbíos                  Gonzalo Pizarro
+      2103                      Sucumbíos                         Putumayo
+      2105                      Sucumbíos                        Sucumbíos
+      1803                     Tungurahua                         Cevallos
+      1804                     Tungurahua                            Mocha
+      1805                     Tungurahua                           Patate
+      1806                     Tungurahua                            Quero
+      1809                     Tungurahua                          Tisaleo
+      1907               Zamora Chinchipe             Centinela del Cóndor
+      1906               Zamora Chinchipe                        El Pangui
+      1903               Zamora Chinchipe                       Nangaritza
+      1908               Zamora Chinchipe                          Palanda
+      1909               Zamora Chinchipe                         Paquisha
+      1904               Zamora Chinchipe                         Yacuambi

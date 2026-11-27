@@ -1,0 +1,39 @@
+=== PERFIL: Tabulados_Estimacion_Proyeccion_v2.xlsx  (hoja 3.3) ===
+Hojas del libro: 38 (nacional, provincial y cantonal). Se usa la 3.3: 'Etapas de vida por Sexo - Nivel Cantonal 2010-2035'
+Dimensión cruda de la hoja: 1343 filas x 84 columnas
+
+--- Estructura (no es una tabla plana) ---
+* Filas 1-12: título, fuente y metadatos (no son datos)
+* Fila 13: encabezado de primer nivel (Código Provincia, Provincia, Código Cantón, Cantón, Etapa de vida, años)
+* Fila 14: años en celdas combinadas (cada año ocupa 3 columnas)
+* Fila 15: sexo (Hombre / Mujer / Total)
+* Columna A vacía; al final una fila 'Total Nacional' y una fila de nota
+
+--- Filas que no son datos cantonales ---
+                                                          cod_prov provincia
+1341                                                Total Nacional       NaN
+1342   Nota: Los valores se encuentran al 30 de junio de cada año.       NaN 
+
+Filas de datos: 1326  ->  221 cantones x 6 etapas de vida
+Etapas: ['Niñas/os de 0 a 11 años', 'Adolescentes de 12 a 17 años', 'Jóvenes de 18 a 29 años', 'Adultas/os de 30 a 64 años', 'Adultas/os mayores de 65 años o más', 'Total'] 
+
+--- Tipos y formatos ---
+cod_prov / cod_canton vienen como texto con cero a la izquierda: ['0101', '0101', '0101']
+Tipos de las columnas de población: ['int']
+
+--- Valores nulos en columnas de datos ---
+0 
+
+Filas duplicadas (cantón + etapa): 0
+
+--- Espacios sobrantes en encabezados / textos ---
+Encabezados con espacios al final: ['Estimaciones ']
+Textos con espacios: 0 cantones
+
+--- Validación interna (2024) ---
+Cantones donde suma de etapas != fila Total: 0
+Cantones donde Hombre + Mujer != Total: 0
+Población nacional 2024 (suma cantones): 17,966,573
+
+Provincias: 24  Cantones: 221
+Provincias: ['Azuay', 'Bolívar', 'Carchi', 'Cañar', 'Chimborazo', 'Cotopaxi', 'El Oro', 'Esmeraldas', 'Galápagos', 'Guayas', 'Imbabura', 'Loja', 'Los Ríos', 'Manabí', 'Morona Santiago', 'Napo', 'Orellana', 'Pastaza', 'Pichincha', 'Santa Elena', 'Santo Domingo de los Tsáchilas', 'Sucumbíos', 'Tungurahua', 'Zamora Chinchipe']

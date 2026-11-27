@@ -1,0 +1,228 @@
+﻿provincia_camas,canton_camas,prov_norm,cant_norm,cod_canton,provincia_pob,canton_pob,estado
+,,AZUAY,CAMILO PONCE ENRIQUEZ,0115,Azuay,Camilo Ponce Enríquez,solo_poblacion
+,,AZUAY,CHORDELEG,0111,Azuay,Chordeleg,solo_poblacion
+Azuay,Cuenca,AZUAY,CUENCA,0101,Azuay,Cuenca,coincide
+,,AZUAY,EL PAN,0112,Azuay,El Pan,solo_poblacion
+Azuay,Girón,AZUAY,GIRON,0102,Azuay,Girón,coincide
+,,AZUAY,GUACHAPALA,0114,Azuay,Guachapala,solo_poblacion
+Azuay,Gualaceo,AZUAY,GUALACEO,0103,Azuay,Gualaceo,coincide
+,,AZUAY,NABON,0104,Azuay,Nabón,solo_poblacion
+,,AZUAY,ONA,0110,Azuay,Oña,solo_poblacion
+Azuay,Paute,AZUAY,PAUTE,0105,Azuay,Paute,coincide
+,,AZUAY,PUCARA,0106,Azuay,Pucará,solo_poblacion
+,,AZUAY,SAN FERNANDO,0107,Azuay,San Fernando,solo_poblacion
+Azuay,Santa Isabel,AZUAY,SANTA ISABEL,0108,Azuay,Santa Isabel,coincide
+,,AZUAY,SEVILLA DE ORO,0113,Azuay,Sevilla de Oro,solo_poblacion
+Azuay,Sigsig,AZUAY,SIGSIG,0109,Azuay,Sígsig,coincide
+,,BOLIVAR,CALUMA,0206,Bolívar,Caluma,solo_poblacion
+Bolívar,Chillanes,BOLIVAR,CHILLANES,0202,Bolívar,Chillanes,coincide
+,,BOLIVAR,CHIMBO,0203,Bolívar,Chimbo,solo_poblacion
+,,BOLIVAR,ECHEANDIA,0204,Bolívar,Echeandía,solo_poblacion
+Bolívar,Guaranda,BOLIVAR,GUARANDA,0201,Bolívar,Guaranda,coincide
+,,BOLIVAR,LAS NAVES,0207,Bolívar,Las Naves,solo_poblacion
+Bolívar,San Miguel,BOLIVAR,SAN MIGUEL,0205,Bolívar,San Miguel,coincide
+Cañar,Azogues,CANAR,AZOGUES,0301,Cañar,Azogues,coincide
+,,CANAR,BIBLIAN,0302,Cañar,Biblián,solo_poblacion
+Cañar,Cañar,CANAR,CANAR,0303,Cañar,Cañar,coincide
+,,CANAR,DELEG,0306,Cañar,Déleg,solo_poblacion
+,,CANAR,EL TAMBO,0305,Cañar,El Tambo,solo_poblacion
+Cañar,La Troncal,CANAR,LA TRONCAL,0304,Cañar,La Troncal,coincide
+,,CANAR,SUSCAL,0307,Cañar,Suscal,solo_poblacion
+,,CARCHI,BOLIVAR,0402,Carchi,Bolívar,solo_poblacion
+Carchi,Espejo,CARCHI,ESPEJO,0403,Carchi,Espejo,coincide
+,,CARCHI,MIRA,0404,Carchi,Mira,solo_poblacion
+Carchi,Montúfar,CARCHI,MONTUFAR,0405,Carchi,Montúfar,coincide
+,,CARCHI,SAN PEDRO DE HUACA,0406,Carchi,San Pedro de Huaca,solo_poblacion
+Carchi,Tulcán,CARCHI,TULCAN,0401,Carchi,Tulcán,coincide
+Chimborazo,Alausí,CHIMBORAZO,ALAUSI,0602,Chimborazo,Alausí,coincide
+Chimborazo,Chambo,CHIMBORAZO,CHAMBO,0604,Chimborazo,Chambo,coincide
+Chimborazo,Chunchi,CHIMBORAZO,CHUNCHI,0605,Chimborazo,Chunchi,coincide
+Chimborazo,Colta,CHIMBORAZO,COLTA,0603,Chimborazo,Colta,coincide
+,,CHIMBORAZO,CUMANDA,0610,Chimborazo,Cumandá,solo_poblacion
+Chimborazo,Guamote,CHIMBORAZO,GUAMOTE,0606,Chimborazo,Guamote,coincide
+,,CHIMBORAZO,GUANO,0607,Chimborazo,Guano,solo_poblacion
+,,CHIMBORAZO,PALLATANGA,0608,Chimborazo,Pallatanga,solo_poblacion
+,,CHIMBORAZO,PENIPE,0609,Chimborazo,Penipe,solo_poblacion
+Chimborazo,Riobamba,CHIMBORAZO,RIOBAMBA,0601,Chimborazo,Riobamba,coincide
+Cotopaxi,La Maná,COTOPAXI,LA MANA,0502,Cotopaxi,La Maná,coincide
+Cotopaxi,Latacunga,COTOPAXI,LATACUNGA,0501,Cotopaxi,Latacunga,coincide
+Cotopaxi,Pangua,COTOPAXI,PANGUA,0503,Cotopaxi,Pangua,coincide
+Cotopaxi,Pujilí,COTOPAXI,PUJILI,0504,Cotopaxi,Pujilí,coincide
+Cotopaxi,Salcedo,COTOPAXI,SALCEDO,0505,Cotopaxi,Salcedo,coincide
+,,COTOPAXI,SAQUISILI,0506,Cotopaxi,Saquisilí,solo_poblacion
+Cotopaxi,Sigchos,COTOPAXI,SIGCHOS,0507,Cotopaxi,Sigchos,coincide
+El Oro,Arenillas,EL ORO,ARENILLAS,0702,El Oro,Arenillas,coincide
+,,EL ORO,ATAHUALPA,0703,El Oro,Atahualpa,solo_poblacion
+,,EL ORO,BALSAS,0704,El Oro,Balsas,solo_poblacion
+,,EL ORO,CHILLA,0705,El Oro,Chilla,solo_poblacion
+El Oro,El Guabo,EL ORO,EL GUABO,0706,El Oro,El Guabo,coincide
+El Oro,Huaquillas,EL ORO,HUAQUILLAS,0707,El Oro,Huaquillas,coincide
+,,EL ORO,LAS LAJAS,0714,El Oro,Las Lajas,solo_poblacion
+El Oro,Machala,EL ORO,MACHALA,0701,El Oro,Machala,coincide
+,,EL ORO,MARCABELI,0708,El Oro,Marcabelí,solo_poblacion
+El Oro,Pasaje,EL ORO,PASAJE,0709,El Oro,Pasaje,coincide
+El Oro,Piñas,EL ORO,PINAS,0710,El Oro,Piñas,coincide
+,,EL ORO,PORTOVELO,0711,El Oro,Portovelo,solo_poblacion
+El Oro,Santa Rosa,EL ORO,SANTA ROSA,0712,El Oro,Santa Rosa,coincide
+El Oro,Zaruma,EL ORO,ZARUMA,0713,El Oro,Zaruma,coincide
+Esmeraldas,Atacames,ESMERALDAS,ATACAMES,0806,Esmeraldas,Atacames,coincide
+Esmeraldas,Eloy Alfaro,ESMERALDAS,ELOY ALFARO,0802,Esmeraldas,Eloy Alfaro,coincide
+Esmeraldas,Esmeraldas,ESMERALDAS,ESMERALDAS,0801,Esmeraldas,Esmeraldas,coincide
+Esmeraldas,Muisne,ESMERALDAS,MUISNE,0803,Esmeraldas,Muisne,coincide
+Esmeraldas,Quininde,ESMERALDAS,QUININDE,0804,Esmeraldas,Quinindé,coincide
+,,ESMERALDAS,RIOVERDE,0807,Esmeraldas,Rioverde,solo_poblacion
+Esmeraldas,San Lorenzo,ESMERALDAS,SAN LORENZO,0805,Esmeraldas,San Lorenzo,coincide
+,,GALAPAGOS,ISABELA,2002,Galápagos,Isabela,solo_poblacion
+Galápagos,San Cristobal,GALAPAGOS,SAN CRISTOBAL,2001,Galápagos,San Cristóbal,coincide
+Galápagos,Santa Cruz,GALAPAGOS,SANTA CRUZ,2003,Galápagos,Santa Cruz,coincide
+,,GUAYAS,ALFREDO BAQUERIZO MORENO (JUJAN),0902,Guayas,Alfredo Baquerizo Moreno (Jujan),solo_poblacion
+,,GUAYAS,BALAO,0903,Guayas,Balao,solo_poblacion
+Guayas,Balzar,GUAYAS,BALZAR,0904,Guayas,Balzar,coincide
+,,GUAYAS,COLIMES,0905,Guayas,Colimes,solo_poblacion
+,,GUAYAS,CORONEL MARCELINO MARIDUENA,0923,Guayas,Coronel Marcelino Maridueña,solo_poblacion
+Guayas,Crnel. Marcelino Maridueña,GUAYAS,CRNEL. MARCELINO MARIDUENA,,,,solo_camas
+Guayas,Daule,GUAYAS,DAULE,0906,Guayas,Daule,coincide
+Guayas,Durán,GUAYAS,DURAN,0907,Guayas,Durán,coincide
+,,GUAYAS,EL EMPALME,0908,Guayas,El Empalme,solo_poblacion
+Guayas,El Triunfo,GUAYAS,EL TRIUNFO,0909,Guayas,El Triunfo,coincide
+Guayas,Empalme,GUAYAS,EMPALME,,,,solo_camas
+,,GUAYAS,GENERAL ANTONIO ELIZALDE,0927,Guayas,General Antonio Elizalde,solo_poblacion
+Guayas,Guayaquil,GUAYAS,GUAYAQUIL,0901,Guayas,Guayaquil,coincide
+,,GUAYAS,ISIDRO AYORA,0928,Guayas,Isidro Ayora,solo_poblacion
+Guayas,Lomas De Sargentillo,GUAYAS,LOMAS DE SARGENTILLO,0924,Guayas,Lomas de Sargentillo,coincide
+Guayas,Milagro,GUAYAS,MILAGRO,0910,Guayas,Milagro,coincide
+Guayas,Naranjal,GUAYAS,NARANJAL,0911,Guayas,Naranjal,coincide
+Guayas,Naranjito,GUAYAS,NARANJITO,0912,Guayas,Naranjito,coincide
+,,GUAYAS,NOBOL,0925,Guayas,Nobol,solo_poblacion
+,,GUAYAS,PALESTINA,0913,Guayas,Palestina,solo_poblacion
+Guayas,Pedro Carbo,GUAYAS,PEDRO CARBO,0914,Guayas,Pedro Carbo,coincide
+Guayas,Playas,GUAYAS,PLAYAS,0921,Guayas,Playas,coincide
+Guayas,Salitre,GUAYAS,SALITRE,0919,Guayas,Salitre,coincide
+Guayas,Samborondón,GUAYAS,SAMBORONDON,0916,Guayas,Samborondón,coincide
+Guayas,San Jacinto De Yaguachi,GUAYAS,SAN JACINTO DE YAGUACHI,0920,Guayas,San Jacinto de Yaguachi,coincide
+Guayas,Santa Lucia,GUAYAS,SANTA LUCIA,0918,Guayas,Santa Lucía,coincide
+,,GUAYAS,SIMON BOLIVAR,0922,Guayas,Simón Bolívar,solo_poblacion
+Imbabura,Antonio Ante,IMBABURA,ANTONIO ANTE,1002,Imbabura,Antonio Ante,coincide
+,,IMBABURA,COTACACHI,1003,Imbabura,Cotacachi,solo_poblacion
+Imbabura,Cotacahi,IMBABURA,COTACAHI,,,,solo_camas
+Imbabura,Ibarra,IMBABURA,IBARRA,1001,Imbabura,Ibarra,coincide
+Imbabura,Otavalo,IMBABURA,OTAVALO,1004,Imbabura,Otavalo,coincide
+,,IMBABURA,PIMAMPIRO,1005,Imbabura,Pimampiro,solo_poblacion
+,,IMBABURA,SAN MIGUEL DE URCUQUI,1006,Imbabura,San Miguel de Urcuquí,solo_poblacion
+Loja,Calvas,LOJA,CALVAS,1102,Loja,Calvas,coincide
+,,LOJA,CATAMAYO,1103,Loja,Catamayo,solo_poblacion
+,,LOJA,CELICA,1104,Loja,Celica,solo_poblacion
+,,LOJA,CHAGUARPAMBA,1105,Loja,Chaguarpamba,solo_poblacion
+Loja,Espíndola,LOJA,ESPINDOLA,1106,Loja,Espíndola,coincide
+,,LOJA,GONZANAMA,1107,Loja,Gonzanamá,solo_poblacion
+Loja,Loja,LOJA,LOJA,1101,Loja,Loja,coincide
+Loja,Macará,LOJA,MACARA,1108,Loja,Macará,coincide
+,,LOJA,OLMEDO,1116,Loja,Olmedo,solo_poblacion
+Loja,Paltas,LOJA,PALTAS,1109,Loja,Paltas,coincide
+,,LOJA,PINDAL,1114,Loja,Pindal,solo_poblacion
+Loja,Puyango,LOJA,PUYANGO,1110,Loja,Puyango,coincide
+,,LOJA,QUILANGA,1115,Loja,Quilanga,solo_poblacion
+Loja,Saraguro,LOJA,SARAGURO,1111,Loja,Saraguro,coincide
+,,LOJA,SOZORANGA,1112,Loja,Sozoranga,solo_poblacion
+,,LOJA,ZAPOTILLO,1113,Loja,Zapotillo,solo_poblacion
+Los Ríos,Baba,LOS RIOS,BABA,1202,Los Ríos,Baba,coincide
+Los Ríos,Babahoyo,LOS RIOS,BABAHOYO,1201,Los Ríos,Babahoyo,coincide
+Los Ríos,Buena Fé,LOS RIOS,BUENA FE,1210,Los Ríos,Buena Fe,coincide
+,,LOS RIOS,MOCACHE,1212,Los Ríos,Mocache,solo_poblacion
+,,LOS RIOS,MONTALVO,1203,Los Ríos,Montalvo,solo_poblacion
+,,LOS RIOS,PALENQUE,1209,Los Ríos,Palenque,solo_poblacion
+Los Ríos,Puebloviejo,LOS RIOS,PUEBLOVIEJO,1204,Los Ríos,Puebloviejo,coincide
+Los Ríos,Quevedo,LOS RIOS,QUEVEDO,1205,Los Ríos,Quevedo,coincide
+,,LOS RIOS,QUINSALOMA,1213,Los Ríos,Quinsaloma,solo_poblacion
+Los Ríos,Urdaneta,LOS RIOS,URDANETA,1206,Los Ríos,Urdaneta,coincide
+,,LOS RIOS,VALENCIA,1211,Los Ríos,Valencia,solo_poblacion
+Los Ríos,Ventanas,LOS RIOS,VENTANAS,1207,Los Ríos,Ventanas,coincide
+Los Ríos,Vinces,LOS RIOS,VINCES,1208,Los Ríos,Vinces,coincide
+,,MANABI,24 DE MAYO,1316,Manabí,24 de Mayo,solo_poblacion
+Manabí,Bolívar,MANABI,BOLIVAR,1302,Manabí,Bolívar,coincide
+Manabí,Chone,MANABI,CHONE,1303,Manabí,Chone,coincide
+Manabí,El Carmen,MANABI,EL CARMEN,1304,Manabí,El Carmen,coincide
+Manabí,Flavio Alfaro,MANABI,FLAVIO ALFARO,1305,Manabí,Flavio Alfaro,coincide
+,,MANABI,JAMA,1320,Manabí,Jama,solo_poblacion
+,,MANABI,JARAMIJO,1321,Manabí,Jaramijó,solo_poblacion
+Manabí,Jipijapa,MANABI,JIPIJAPA,1306,Manabí,Jipijapa,coincide
+,,MANABI,JUNIN,1307,Manabí,Junín,solo_poblacion
+Manabí,Manta,MANABI,MANTA,1308,Manabí,Manta,coincide
+Manabí,Montecristi,MANABI,MONTECRISTI,1309,Manabí,Montecristi,coincide
+,,MANABI,OLMEDO,1318,Manabí,Olmedo,solo_poblacion
+Manabí,Paján,MANABI,PAJAN,1310,Manabí,Paján,coincide
+Manabí,Pedernales,MANABI,PEDERNALES,1317,Manabí,Pedernales,coincide
+Manabí,Pichincha,MANABI,PICHINCHA,1311,Manabí,Pichincha,coincide
+Manabí,Portoviejo,MANABI,PORTOVIEJO,1301,Manabí,Portoviejo,coincide
+,,MANABI,PUERTO LOPEZ,1319,Manabí,Puerto López,solo_poblacion
+Manabí,Rocafuerte,MANABI,ROCAFUERTE,1312,Manabí,Rocafuerte,coincide
+Manabí,San Vicente,MANABI,SAN VICENTE,1322,Manabí,San Vicente,coincide
+,,MANABI,SANTA ANA,1313,Manabí,Santa Ana,solo_poblacion
+Manabí,Sucre,MANABI,SUCRE,1314,Manabí,Sucre,coincide
+Manabí,Tosagua,MANABI,TOSAGUA,1315,Manabí,Tosagua,coincide
+Morona Santiago,Gualaquiza,MORONA SANTIAGO,GUALAQUIZA,1402,Morona Santiago,Gualaquiza,coincide
+,,MORONA SANTIAGO,HUAMBOYA,1407,Morona Santiago,Huamboya,solo_poblacion
+Morona Santiago,Limón Indanza,MORONA SANTIAGO,LIMON INDANZA,1403,Morona Santiago,Limón Indanza,coincide
+,,MORONA SANTIAGO,LOGRONO,1410,Morona Santiago,Logroño,solo_poblacion
+Morona Santiago,Morona,MORONA SANTIAGO,MORONA,1401,Morona Santiago,Morona,coincide
+,,MORONA SANTIAGO,PABLO SEXTO,1411,Morona Santiago,Pablo Sexto,solo_poblacion
+,,MORONA SANTIAGO,PALORA,1404,Morona Santiago,Palora,solo_poblacion
+,,MORONA SANTIAGO,SAN JUAN BOSCO,1408,Morona Santiago,San Juan Bosco,solo_poblacion
+Morona Santiago,Santiago,MORONA SANTIAGO,SANTIAGO,1405,Morona Santiago,Santiago,coincide
+Morona Santiago,Sucúa,MORONA SANTIAGO,SUCUA,1406,Morona Santiago,Sucúa,coincide
+Morona Santiago,Taisha,MORONA SANTIAGO,TAISHA,1409,Morona Santiago,Taisha,coincide
+,,MORONA SANTIAGO,TIWINTZA,1412,Morona Santiago,Tiwintza,solo_poblacion
+,,NAPO,ARCHIDONA,1503,Napo,Archidona,solo_poblacion
+,,NAPO,CARLOS JULIO AROSEMENA TOLA,1509,Napo,Carlos Julio Arosemena Tola,solo_poblacion
+,,NAPO,EL CHACO,1504,Napo,El Chaco,solo_poblacion
+Napo,Quijos,NAPO,QUIJOS,1507,Napo,Quijos,coincide
+Napo,Tena,NAPO,TENA,1501,Napo,Tena,coincide
+Orellana,Aguarico,ORELLANA,AGUARICO,2202,Orellana,Aguarico,coincide
+,,ORELLANA,FRANCISCO DE ORELLANA,2201,Orellana,Francisco de Orellana,solo_poblacion
+Orellana,La Joya De Los Sachas,ORELLANA,LA JOYA DE LOS SACHAS,2203,Orellana,La Joya de los Sachas,coincide
+,,ORELLANA,LORETO,2204,Orellana,Loreto,solo_poblacion
+Orellana,Orellana,ORELLANA,ORELLANA,,,,solo_camas
+,,PASTAZA,ARAJUNO,1604,Pastaza,Arajuno,solo_poblacion
+,,PASTAZA,MERA,1602,Pastaza,Mera,solo_poblacion
+Pastaza,Pastaza,PASTAZA,PASTAZA,1601,Pastaza,Pastaza,coincide
+,,PASTAZA,SANTA CLARA,1603,Pastaza,Santa Clara,solo_poblacion
+Pichincha,Cayambe,PICHINCHA,CAYAMBE,1702,Pichincha,Cayambe,coincide
+,,PICHINCHA,DISTRITO METROPOLITANO DE QUITO,1701,Pichincha,Distrito Metropolitano de Quito,solo_poblacion
+Pichincha,Mejía,PICHINCHA,MEJIA,1703,Pichincha,Mejía,coincide
+,,PICHINCHA,PEDRO MONCAYO,1704,Pichincha,Pedro Moncayo,solo_poblacion
+Pichincha,Pedro Vicente Maldonado,PICHINCHA,PEDRO VICENTE MALDONADO,1708,Pichincha,Pedro Vicente Maldonado,coincide
+,,PICHINCHA,PUERTO QUITO,1709,Pichincha,Puerto Quito,solo_poblacion
+Pichincha,Quito,PICHINCHA,QUITO,,,,solo_camas
+Pichincha,Rumiñahui,PICHINCHA,RUMINAHUI,1705,Pichincha,Rumiñahui,coincide
+,,PICHINCHA,SAN MIGUEL DE LOS BANCOS,1707,Pichincha,San Miguel de los Bancos,solo_poblacion
+Santa Elena,La Libertad,SANTA ELENA,LA LIBERTAD,2402,Santa Elena,La Libertad,coincide
+Santa Elena,Salinas,SANTA ELENA,SALINAS,2403,Santa Elena,Salinas,coincide
+Santa Elena,Santa Elena,SANTA ELENA,SANTA ELENA,2401,Santa Elena,Santa Elena,coincide
+,,SANTO DOMINGO DE LOS TSACHILAS,LA CONCORDIA,2302,Santo Domingo de los Tsáchilas,La Concordia,solo_poblacion
+Santo Domingo de los Tsáchilas,La Condordia,SANTO DOMINGO DE LOS TSACHILAS,LA CONDORDIA,,,,solo_camas
+Santo Domingo de los Tsáchilas,Santo Domingo,SANTO DOMINGO DE LOS TSACHILAS,SANTO DOMINGO,2301,Santo Domingo de los Tsáchilas,Santo Domingo,coincide
+,,SUCUMBIOS,CASCALES,2106,Sucumbíos,Cascales,solo_poblacion
+,,SUCUMBIOS,CUYABENO,2107,Sucumbíos,Cuyabeno,solo_poblacion
+,,SUCUMBIOS,GONZALO PIZARRO,2102,Sucumbíos,Gonzalo Pizarro,solo_poblacion
+Sucumbíos,Lago Agrio,SUCUMBIOS,LAGO AGRIO,2101,Sucumbíos,Lago Agrio,coincide
+,,SUCUMBIOS,PUTUMAYO,2103,Sucumbíos,Putumayo,solo_poblacion
+Sucumbíos,Shushufindi,SUCUMBIOS,SHUSHUFINDI,2104,Sucumbíos,Shushufindi,coincide
+,,SUCUMBIOS,SUCUMBIOS,2105,Sucumbíos,Sucumbíos,solo_poblacion
+Tungurahua,Ambato,TUNGURAHUA,AMBATO,1801,Tungurahua,Ambato,coincide
+Tungurahua,Baños De Agua Santa,TUNGURAHUA,BANOS DE AGUA SANTA,1802,Tungurahua,Baños de Agua Santa,coincide
+,,TUNGURAHUA,CEVALLOS,1803,Tungurahua,Cevallos,solo_poblacion
+,,TUNGURAHUA,MOCHA,1804,Tungurahua,Mocha,solo_poblacion
+,,TUNGURAHUA,PATATE,1805,Tungurahua,Patate,solo_poblacion
+,,TUNGURAHUA,QUERO,1806,Tungurahua,Quero,solo_poblacion
+Tungurahua,San Pedro De Pelileo,TUNGURAHUA,SAN PEDRO DE PELILEO,1807,Tungurahua,San Pedro de Pelileo,coincide
+Tungurahua,Santiago De Pillaro,TUNGURAHUA,SANTIAGO DE PILLARO,1808,Tungurahua,Santiago de Píllaro,coincide
+,,TUNGURAHUA,TISALEO,1809,Tungurahua,Tisaleo,solo_poblacion
+,,ZAMORA CHINCHIPE,CENTINELA DEL CONDOR,1907,Zamora Chinchipe,Centinela del Cóndor,solo_poblacion
+Zamora Chinchipe,Chinchipe,ZAMORA CHINCHIPE,CHINCHIPE,1902,Zamora Chinchipe,Chinchipe,coincide
+,,ZAMORA CHINCHIPE,EL PANGUI,1906,Zamora Chinchipe,El Pangui,solo_poblacion
+,,ZAMORA CHINCHIPE,NANGARITZA,1903,Zamora Chinchipe,Nangaritza,solo_poblacion
+,,ZAMORA CHINCHIPE,PALANDA,1908,Zamora Chinchipe,Palanda,solo_poblacion
+,,ZAMORA CHINCHIPE,PAQUISHA,1909,Zamora Chinchipe,Paquisha,solo_poblacion
+,,ZAMORA CHINCHIPE,YACUAMBI,1904,Zamora Chinchipe,Yacuambi,solo_poblacion
+Zamora Chinchipe,Yantzaza,ZAMORA CHINCHIPE,YANTZAZA,1905,Zamora Chinchipe,Yantzaza,coincide
+Zamora Chinchipe,Zamora,ZAMORA CHINCHIPE,ZAMORA,1901,Zamora Chinchipe,Zamora,coincide
