@@ -22,6 +22,7 @@ datos_fuente/        Los dos archivos originales del INEC + README con enlaces
 scripts_etl/         Scripts de exploración, diagnóstico y ETL (Python + pandas)
 datos_resultantes/   Base integrada SQLite (solucion_bi.db) – se abre con DB Browser for SQLite
 evidencias/          Salidas del diagnóstico y de las validaciones
+propuesta_almacenamiento.md   Actividad 4: Data Mart, mantenimiento y uso de los datos
 ```
 
 ## Cómo reproducir
@@ -55,4 +56,5 @@ Para revisar la base: abre `datos_resultantes/solucion_bi.db` en [DB Browser for
 - [x] Actividad 1 – Selección y exploración de fuentes
 - [x] Actividad 2 – Diagnóstico de calidad y diseño de la integración
 - [x] Actividad 3 – Implementación del proceso ETL
-- [ ] Actividad 4 – Propuesta de almacenamiento y utilización
+- [x] Actividad 4 – Propuesta de almacenamiento y utilización → [`propuesta_almacenamiento.md`](propuesta_almacenamiento.md)
+- [ ] Informe técnico en PDF (se entrega en EVA)
